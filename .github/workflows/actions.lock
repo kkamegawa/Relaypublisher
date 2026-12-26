@@ -12,7 +12,7 @@ workflows:
         - 'actions/download-artifact@v8.0.2'
         - 'actions/setup-dotnet@v6.1.0'
         - 'actions/upload-artifact@v7.0.2'
-        - 'azure/login@v3.1.0'
+        - 'azure/login@v3.1.1'
     '.github/workflows/release-publish.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
@@ -77,9 +77,9 @@ dependencies:
         commit: 'sha1-7184910d9eb2b1c5e48f7073824a90609bb9b6d6'
         owner_id: 6844498
         repo_id: 210798615
-    'azure/login@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-a641126d1b8aa4d1fa005f4f92df94a3a4c4c906'
+    'azure/login@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-dd104cccd42cbd608de2c6d3d0c5822097a29b4e'
         owner_id: 6844498
         repo_id: 210798615
     'nuget/login@v1.2.0':
